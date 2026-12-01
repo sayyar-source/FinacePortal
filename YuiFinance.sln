@@ -4,6 +4,8 @@ VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YuiFinance.Domain", "src\YuiFinance.Domain\YuiFinance.Domain.csproj", "{735CB6F3-0788-5B24-A794-39E187D0E7F5}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YuiFinance.Application", "src\YuiFinance.Application\YuiFinance.Application.csproj", "{C3CD0EEA-237F-5CF9-BC79-2B18CC4B6B75}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -14,6 +16,10 @@ Global
 		{735CB6F3-0788-5B24-A794-39E187D0E7F5}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{735CB6F3-0788-5B24-A794-39E187D0E7F5}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{735CB6F3-0788-5B24-A794-39E187D0E7F5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C3CD0EEA-237F-5CF9-BC79-2B18CC4B6B75}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C3CD0EEA-237F-5CF9-BC79-2B18CC4B6B75}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C3CD0EEA-237F-5CF9-BC79-2B18CC4B6B75}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C3CD0EEA-237F-5CF9-BC79-2B18CC4B6B75}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
